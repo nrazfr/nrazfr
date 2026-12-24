@@ -2,8 +2,16 @@
 <p align="center"><b>Software Engineer | Full-Stack Web Development</b></p>
 
 <p align="center">
-  <a href="https://github.com/nrazfr"><img src="https://img.shields.io/badge/GitHub-nrazfr-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/noor-azfar-hakeem-838345242"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/nrazfr"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
+
+## About Me
+
+- I love solving problems through programming and turning ideas into working software
+- Currently developing a digital learning game for primary school students
+- Interested in full-stack web development, clean architecture, and building things people actually use
+- Always exploring new technologies and improving the way I build
 
 ## Technical Skills
 
@@ -41,4 +49,8 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=nrazfr&show_icons=true&theme=default" alt="GitHub Stats" height="170"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nrazfr&layout=compact&theme=default" alt="Most Used Languages" height="170"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nrazfr&theme=default" alt="GitHub Streak"/>
 </p>
